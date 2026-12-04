@@ -53,7 +53,7 @@ class AnnotationExtractor :
         This method extracts different types for annotations from Whole Slide Images.
         It can save the extracted annottions to the output directory as defined in inputs.
         This code also handles several annotations per slide. 
-        The output directory will be generated based on the strucutr of the input directories.
+        The output directory will be generated based on the structure of the input directories.
 
         :Parameters:
             save_dir : string
@@ -102,7 +102,7 @@ class AnnotationExtractor :
                         #fig.tight_layout(pad=5.0)
                         sw = False
                         
-                    print("\n Region numer ",num)
+                    print("\n Region number ",num)
                     Vertices = Region.findall("./Vertices/Vertex")
                     x = []
                     y = []
@@ -130,13 +130,13 @@ class AnnotationExtractor :
                         print("....poly")
                         cv2.fillPoly(mask, [points], color=(255,255,255))
 
-                    if(len(x)==2): # cirlce or ellipse
+                    if(len(x)==2): # circle or ellipse
 
                         x_c_int = int(points[1,0]/2)
                         y_c_int =int(points[1,1]/2)
                         center_coordinates=(x_c_int,y_c_int)
 
-                        if(points[:,0][1]==points[:,1][1]): #cirlce
+                        if(points[:,0][1]==points[:,1][1]): #circle
                             print("....circle ")
                             cv2.circle(img=mask, center =center_coordinates, radius=x_c_int , color =(255,255,255), thickness=-1)
 
