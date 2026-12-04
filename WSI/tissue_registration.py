@@ -472,7 +472,7 @@ class tissue_registration:
         # Create one Annotation per label
         #for annotation_id, (label, coords_list) in enumerate(label_to_coords.items()):
         for annotation_id, label in enumerate(all_labels):
-            coords_list = label_to_coords.get(label, [])  # get list, empty if missin
+            coords_list = label_to_coords.get(label, [])  # get list, empty if missing
             annotation = etree.SubElement(root, "Annotation", 
                                           Id=str(annotation_id + 1),
                                           Name=label,

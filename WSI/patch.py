@@ -399,7 +399,7 @@ class PatchExtractor :
         It can save the extracted annottions to the output directory as defined in inputs.
         Before running this function, please call annotation.ann_extractor.extract_ann(save_dir, XMLs, WSIs) to generate annotations. 
         The output directory will be generated based on the strucutr of the input directories.
-        IF the WSI Magnification is 13X or 20X, this code will automaticall convert to 20X.
+        IF the WSI Magnification is 13X or 20X, this code will automatically convert to 20X.
               
         :Parameters:
             INPUTDIR : string

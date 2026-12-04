@@ -93,7 +93,7 @@ To see a thumbnail of the WSI, we use the get_thumbnail method of wsi_reader. We
 	plt.imshow(tile)
 	plt.title("WSI thumbnail")
 
-Now we can call the patch_extraction method of the WSIpatch_extractor class to extract image patches. You can use the following code to call this methos.
+Now we can call the patch_extraction method of the WSIpatch_extractor class to extract image patches. You can use the following code to call this method.
 
 .. code-block:: console
 
