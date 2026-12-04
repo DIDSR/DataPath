@@ -11,6 +11,11 @@ __pycache__/
 venv/
 
 # ================================
+# Jupyter
+# ================================
+.ipynb_checkpoints/
+
+# ================================
 # Sphinx documentation
 # ================================
 # Ignore built documentation (never commit)
