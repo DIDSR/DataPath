@@ -1,0 +1,99 @@
+version = 1
+
+# DataPath is a work of the U.S. Food and Drug Administration (FDA),
+# CDRH / OSEL / Division of Imaging, Diagnostics, and Software Reliability.
+# As a work of the United States Government it is not subject to copyright
+# protection in the United States (17 U.S.C. 105), hence
+# "SPDX-FileCopyrightText: NONE".  To the extent copyright may apply
+# elsewhere, it is dedicated to the public domain under CC0-1.0 (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "NONE"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Sample slide from the OpenSlide test data collection (Carnegie Mellon
+# University), distributed under CC0-1.0:
+# https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/
+# (sha256 ed92d5a9f2e86df67640d6f92ce3e231419ce127131697fbbce42ad5e002c8a7)
+[[annotations]]
+path = [
+    "data/CMU-1-Small-Region.svs",
+    "data/AnnGeneration/CMU-1-Small-Region.svs",
+    "data/images/CMU-1-Small-Region/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Carnegie Mellon University (OpenSlide test data)"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Third-party assets copied by Sphinx and sphinx_rtd_theme into the
+# committed HTML documentation build (docs/_build/html/_static/).
+[[annotations]]
+path = [
+    "docs/_build/html/_static/_sphinx_javascript_frameworks_compat.js",
+    "docs/_build/html/_static/basic.css",
+    "docs/_build/html/_static/doctools.js",
+    "docs/_build/html/_static/documentation_options.js",
+    "docs/_build/html/_static/file.png",
+    "docs/_build/html/_static/language_data.js",
+    "docs/_build/html/_static/minus.png",
+    "docs/_build/html/_static/plus.png",
+    "docs/_build/html/_static/searchtools.js",
+    "docs/_build/html/_static/sphinx_highlight.js",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Sphinx contributors"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = "docs/_build/html/_static/pygments.css"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Pygments contributors"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = "docs/_build/html/_static/jquery.js"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "OpenJS Foundation and other contributors"
+SPDX-License-Identifier = "MIT"
+
+# sphinx_rtd_theme; theme.css also embeds the Font Awesome 4.7 CSS and
+# normalize.css-based reset rules (both MIT)
+[[annotations]]
+path = [
+    "docs/_build/html/_static/css/badge_only.css",
+    "docs/_build/html/_static/css/theme.css",
+    "docs/_build/html/_static/js/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "2013-2018 Dave Snider, Read the Docs, Inc. & contributors",
+    "Dave Gandy (Font Awesome)",
+    "Nicolas Gallagher and Jonathan Neal (normalize.css)",
+]
+SPDX-License-Identifier = "MIT"
+
+# Font Awesome 4.7 fonts declare no Reserved Font Name
+[[annotations]]
+path = "docs/_build/html/_static/css/fonts/fontawesome-webfont.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2016 Dave Gandy (Font Awesome)"
+SPDX-License-Identifier = "OFL-1.1-no-RFN"
+
+[[annotations]]
+path = [
+    "docs/_build/html/_static/css/fonts/lato-*",
+    "docs/_build/html/_static/fonts/Lato/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2015 tyPoland Lukasz Dziedzic, with Reserved Font Name \"Lato\""
+SPDX-License-Identifier = "OFL-1.1-RFN"
+
+[[annotations]]
+path = [
+    "docs/_build/html/_static/css/fonts/Roboto-Slab-*",
+    "docs/_build/html/_static/fonts/RobotoSlab/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2013 Google (Roboto Slab)"
+SPDX-License-Identifier = "Apache-2.0"
