@@ -49,7 +49,7 @@ class Annotation_Generator:
             path_size : integer
                 Patch size
             Regions : object
-                the corresponsing XML region object
+                the corresponding XML region object
             
 
         :Returns:
@@ -83,7 +83,7 @@ class Annotation_Generator:
 
     def create_xml(self,input_DIR, file_path  ,path_size , save_xml_path):
         """
-        This method reads the map file generated uisng the ROI_Generator.generate_map_file and generated the XML annotation file based on Aperio ImageScope standard.
+        This method reads the map file generated using the ROI_Generator.generate_map_file and generated the XML annotation file based on Aperio ImageScope standard.
 
         :Parameters:
             input_DIR : string

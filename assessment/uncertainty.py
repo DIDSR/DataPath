@@ -44,7 +44,7 @@ class Uncertainty_Analysis:
 
 
     def get_report (self, y_pred ,y_truth) :
-        """ This method recieve the machine learning prediction output and the ground truth and report several metrics. This is the main metod of the Uncertainty_Analysis class which calls other methods to procude results.
+        """ This method receive the machine learning prediction output and the ground truth and report several metrics. This is the main method of the Uncertainty_Analysis class which calls other methods to produce results.
         
         :Parameters:
            y_truth: ground_truth -  np.array of 0 and 1
@@ -155,7 +155,7 @@ class Uncertainty_Analysis:
         
         :Parameters:
           tp: number of positive outcomes, TP in this case
-          n: number of attemps, TP+FP for Precision, TP+FN for Recall
+          n: number of attempts, TP+FP for Precision, TP+FN for Recall
           alpha: confidence level
         
         :Returns:

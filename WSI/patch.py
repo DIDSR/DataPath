@@ -73,7 +73,7 @@ class WSIpatch_extractor:
         intensity_threshold: integer
             the threshold to include image patches
         std_threshold: integer
-            the standard deviation threhold to include image patches
+            the standard deviation threshold to include image patches
         patch_number : boolean
             the number of patches to be extracted. Set to ‘-1’ to extract all possible image patches
             
@@ -222,7 +222,7 @@ class WSIpatch_extractor:
                     break
 
 
-            spointx, spointy = rand_x*factor, rand_y*factor #multipled by factor to get the original co-ordinates as in WSI and not the as per the level 
+            spointx, spointy = rand_x*factor, rand_y*factor #multiplied by factor to get the original coordinates as in WSI and not the as per the level 
 
 
             patchimg = Slide.read_region((spointx, spointy), level, (patch_size, patch_size))                        
@@ -395,11 +395,11 @@ class PatchExtractor :
     
     def gen_patch(self, INPUTDIR,PatchSize,Number_of_Patches,intensity_check,intensity_threshold,OUTPUTDIR):
         """
-        This function extracts a number of pactches from extracted annotations.
+        This function extracts a number of patches from extracted annotations.
         It can save the extracted annottions to the output directory as defined in inputs.
         Before running this function, please call annotation.ann_extractor.extract_ann(save_dir, XMLs, WSIs) to generate annotations. 
-        The output directory will be generated based on the strucutr of the input directories.
-        IF the WSI Magnification is 13X or 20X, this code will automaticall convert to 20X.
+        The output directory will be generated based on the structure of the input directories.
+        IF the WSI Magnification is 13X or 20X, this code will automatically convert to 20X.
               
         :Parameters:
             INPUTDIR : string

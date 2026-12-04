@@ -56,7 +56,7 @@ class WSIReader:
       
         :Parameters:
         wsi_obj : object
-            recieve the WSI object
+            receive the WSI object
             
         :Returns:
         IMG : Image
@@ -73,9 +73,9 @@ class WSIReader:
         
         :Parameters:
         wsi_obj : object
-            recieve the WSI object
+            receive the WSI object
         bounds : tuple
-            recieve the locations for extracting image from WSI
+            receive the locations for extracting image from WSI
         level : int
             WSI level to extract image from
             
